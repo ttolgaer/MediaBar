@@ -1,0 +1,53 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM64/
+
+# Cache and temporary files
+*.cache
+*.tmp
+*.log
+
+# Certificates and signing keys
+*.pfx
+*.p12
+*.snk
+*.pem
+*.key
+*.pvk
+*.cer
+
+# Microsoft Store packaging
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+*.appx
+*.appxbundle
+*.appxupload
+*.msix
+*.msixbundle
+*.msixupload
+*.appinstaller
+
+# Local secrets
+.env
+.env.*
+secrets.json
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+# Microsoft Store private packaging project
+/MediaBar.Package/
+/mediabar.slnx
