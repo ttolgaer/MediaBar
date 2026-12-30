@@ -1,30 +1,73 @@
+<div align="center">
+
 # MediaBar
+
+**Your music. Right on your taskbar.**
 
 A lightweight and minimal media controller for Windows 11.
 
-MediaBar brings your media information and playback controls
-directly to your desktop, alongside the Windows taskbar.
+![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?style=flat-square&logo=windows)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-x64-gray?style=flat-square)
 
-![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)
-![Framework](https://img.shields.io/badge/.NET-10-512BD4)
-![License](https://img.shields.io/badge/License-MIT-green)
+![MediaBar Cover](screenshots/main.png)
+
+</div>
+
+## About
+
+MediaBar is a minimal Windows 11 desktop application that
+brings your media information and playback controls directly
+to your taskbar area.
+
+Designed to be simple, elegant and unobtrusive.
 
 ## Features
 
-- Minimal and modern interface
-- Play, pause, previous and next track controls
+### Media Controls
+
+- Play, pause, previous and next track
 - Real-time song and artist information
 - Album artwork
 - Playback progress bar
-- Multi-monitor support
-- High DPI support
-- Left and right positioning
-- Customizable opacity and corner radius
-- Auto-hide functionality
-- Automatic hiding during fullscreen applications
+
+### Customization
+
+- Left or right taskbar positioning
+- Primary, secondary or all monitors
+- Adjustable opacity
+- Customizable corner radius
+- Live appearance preview
+
+### Smart Behavior
+
+- Automatically hide when no media is playing
+- Fullscreen application detection
 - Always-on-top option
 - Start with Windows
 - System tray integration
+- High DPI support
+
+## Screenshots
+
+<div align="center">
+
+<img src="screenshots/1.png" width="800" alt="MediaBar screenshot 1">
+
+<br><br>
+
+<img src="screenshots/2.png" alt="MediaBar screenshot 2">
+
+<br><br>
+
+<img src="screenshots/3.png" alt="MediaBar screenshot 3">
+
+<br><br>
+
+<img src="screenshots/4.png" width="800" alt="MediaBar screenshot 4">
+
+</div>
 
 ## System Requirements
 
@@ -61,18 +104,30 @@ APIs. Application preferences are stored locally.
 Bug reports, feature suggestions and contributions
 are welcome.
 
+Please use the GitHub Issues section to share your feedback.
+
 ## Support
 
 If you enjoy using MediaBar, consider starring this
 repository and supporting its development.
 
+Your support helps keep MediaBar evolving.
+
 ## License
 
-MediaBar is released under the MIT License.
+The MediaBar source code is released under the MIT License.
+
 See the [LICENSE](LICENSE) file for details.
 
-## Developer
+Third-party artwork, trademarks and other third-party
+materials remain subject to their respective rights.
 
-Developed by [ttolgaer](https://github.com/ttolgaer).
+---
+
+<div align="center">
+
+Developed by [Tolga ER](https://github.com/ttolgaer)
 
 Made with care for Windows users.
+
+</div>
