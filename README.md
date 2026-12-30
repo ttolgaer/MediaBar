@@ -11,6 +11,11 @@ A lightweight and minimal media controller for Windows 11.
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-x64-gray?style=flat-square)
 
+[![Download MediaBar](https://img.shields.io/badge/Download-MediaBar_v1.0.0-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ttolgaer/MediaBar/releases/download/v1.0.0/MediaBar-v1.0.0-win-x64.zip)
+
+**Free · Open Source · Portable**
+
+Windows 11 x64 · No installation required
 ![MediaBar Cover](screenshots/main.png)
 
 </div>
